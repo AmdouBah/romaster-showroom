@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>ROMASTER® 1987 — Maison de Costume & Showroom Interactif · Istanbul</title>
+  <meta name="description" content="Explorez la maison ROMASTER 1987 à Laleli, Istanbul : maquette architecturale, visite du showroom, veste Full Canvas déconstruite et catalogue complet gros & détail.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230C0A09' stroke='%23D4AF37' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='30' fill='%23F3D98B'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Sticky Liquid Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#act-maquette" class="brand" aria-label="ROMASTER 1987 Accueil">
+        <span class="brand-crest" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <span class="brand-name">ROMASTER</span>
+          <span class="brand-sub">ISTANBUL · 1987</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#act-maquette" data-i18n="navMaquette">Maquette</a>
+        <a href="#act-showroom" data-i18n="navShowroom">Showroom</a>
+        <a href="#act-jacket" data-i18n="navCanvas">Full Canvas</a>
+        <a href="#act-floors" data-i18n="navFloors">Étages 3D</a>
+        <a href="#act-catalog" data-i18n="navCatalog">Catalogue</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="pill-switch" role="group" aria-label="Tarification">
+          <button type="button" class="pill-btn active" id="price-detail-btn" onclick="setPriceMode('detail')" data-i18n="modeDetail">Détail</button>
+          <button type="button" class="pill-btn" id="price-gros-btn" onclick="setPriceMode('gros')" data-i18n="modeGros">Gros</button>
+        </div>
+        <div class="pill-switch" role="group" aria-label="Langue">
+          <button type="button" class="pill-btn active" id="lang-fr-btn" onclick="setLang('fr')">FR</button>
+          <button type="button" class="pill-btn" id="lang-tr-btn" onclick="setLang('tr')">TR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         ACTE 1 — HERO ARCHITECTURAL MAQUETTE (AUREN STYLE)
+         ===================================================== -->
+    <section id="act-maquette" class="act-hero">
+      <div class="hero-media-wrap">
+        <img id="hero-maquette-img" src="assets/cinema/01_maquette.webp" alt="Maquette architecturale ROMASTER 1987" class="hero-img">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-kicker">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <span data-i18n="heroKicker">LALELİ · ISTANBUL · MAISON FONDÉE EN 1987</span>
+        </div>
+        <h1 class="hero-title" data-i18n="heroTitle">UNE LIGNE.<br>UNE MAISON DE LUXE.</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          Du croquis architectural aux salons privés : entrez dans le flagship ROMASTER en défilant, explorez chaque coupe Full Canvas et parcourez les étages gros &amp; détail.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#act-showroom" class="btn-gold">
+            <span data-i18n="heroCtaEnter">Entrer dans le Showroom</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#act-catalog" class="btn-glass">
+            <span data-i18n="heroCtaCatalog">Explorer les 235 Modèles</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 4-Card Liquid Glass Thumbnail Dock -->
+      <div class="hero-dock container" aria-label="Accès rapide aux chapitres">
+        <a href="#act-maquette" class="dock-card">
+          <img src="assets/cinema/01_maquette.webp" alt="Maquette 3D">
+          <div class="dock-meta">
+            <span class="dock-num">01</span>
+            <span class="dock-label" data-i18n="dock1">Maquette 3D</span>
+          </div>
+        </a>
+        <a href="#act-showroom" class="dock-card">
+          <img src="assets/cinema/02_facade.webp" alt="Showroom RDC">
+          <div class="dock-meta">
+            <span class="dock-num">02</span>
+            <span class="dock-label" data-i18n="dock2">Showroom RDC</span>
+          </div>
+        </a>
+        <a href="#act-jacket" class="dock-card">
+          <img src="assets/cinema/06_suit_exploded.webp" alt="Veste Full Canvas">
+          <div class="dock-meta">
+            <span class="dock-num">03</span>
+            <span class="dock-label" data-i18n="dock3">Veste Full Canvas</span>
+          </div>
+        </a>
+        <a href="#act-floors" class="dock-card">
+          <img src="assets/cinema/07_iso_cutaway.webp" alt="Plan Étages">
+          <div class="dock-meta">
+            <span class="dock-num">04</span>
+            <span class="dock-label" data-i18n="dock4">Étages 1·2·3</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACTE 2 — VEO 3.1 CINEMA ENTRANCE & RDC SHOWROOM
+         ===================================================== -->
+    <section id="act-showroom" class="act-scroll-stage">
+      <div class="sticky-stage">
+        <canvas id="canvas-enter" width="960" height="540" aria-label="Visite cinématique de l'entrée ROMASTER"></canvas>
+        <img id="rdc-day-img" src="assets/cinema/03_rdc_day.webp" alt="Showroom ROMASTER Ambiance Jour" class="stage-layer hidden">
+        <img id="rdc-night-img" src="assets/cinema/04_rdc_night.webp" alt="Showroom ROMASTER Ambiance Soir VIP" class="stage-layer hidden">
+        <div class="stage-scrim"></div>
+
+        <!-- Top Stage HUD -->
+        <div class="stage-hud-top container">
+          <div class="stage-heading-box">
+            <span class="eyebrow" data-i18n="act2Eyebrow">ACTE 02 · IMMERSION BOUTIQUE</span>
+            <h2 class="stage-title" id="act2-title" data-i18n="act2TitleFacade">L'Entrée sur Mesihpaşa</h2>
+            <p class="stage-desc" id="act2-desc" data-i18n="act2DescFacade">Scrollez pour ouvrir les portes vitrées et entrer au rez-de-chaussée.</p>
+          </div>
+
+          <!-- JOUR | SOIR Ambiance Toggle (revealed inside showroom) -->
+          <div class="ambiance-wrap" id="ambiance-wrap">
+            <span class="amb-label" data-i18n="ambLabel">Ambiance</span>
+            <div class="pill-switch" role="group" aria-label="Ambiance lumineuse">
+              <button type="button" class="pill-btn active" id="amb-day-btn" onclick="setAmbiance('day')">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/>
+                </svg>
+                <span data-i18n="ambDay">JOUR</span>
+              </button>
+              <button type="button" class="pill-btn" id="amb-night-btn" onclick="setAmbiance('night')">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+                <span data-i18n="ambNight">SOIR</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Glowing Architectural Pins inside Showroom -->
+        <div class="showroom-pins" id="showroom-pins">
+          <button type="button" class="arch-pin" style="left: 19%; top: 44%;" onclick="openZoneDrawer('croise', 'Portants Haut · Costumes Croisés', 'Üst Askı · Kruvaze Takımlar')">
+            <span class="pin-pulse" aria-hidden="true"></span>
+            <span class="pin-body">
+              <span class="pin-t" data-i18n="pinCroise">Portants Haut · Croisés</span>
+              <span class="pin-c" data-count-zone="croise">--</span>
+            </span>
+          </button>
+
+          <button type="button" class="arch-pin" style="left: 21%; top: 68%;" onclick="openZoneDrawer('costume', 'Portants Bas · Costumes 2 Boutons', 'Alt Askı · 2 Düğme Takımlar')">
+            <span class="pin-pulse" aria-hidden="true"></span>
+            <span class="pin-body">
+              <span class="pin-t" data-i18n="pinCostume">Portants Bas · 2 Boutons</span>
+              <span class="pin-c" data-count-zone="costume">--</span>
+            </span>
+          </button>
+
+          <button type="button" class="arch-pin" style="left: 48%; top: 47%;" onclick="openZoneDrawer('cravate', 'Mur Cravates & Accessoires', 'Kravat Duvarı & Kasa')">
+            <span class="pin-pulse" aria-hidden="true"></span>
+            <span class="pin-body">
+              <span class="pin-t" data-i18n="pinCravate">Mur Cravates &amp; Comptoir</span>
+              <span class="pin-c" data-count-zone="cravate">--</span>
+            </span>
+          </button>
+
+          <button type="button" class="arch-pin" style="left: 73%; top: 53%;" onclick="openZoneDrawer('blazer', 'Mannequins · Blazers & Vestes', 'Mankenler · Blazer & Ceket')">
+            <span class="pin-pulse" aria-hidden="true"></span>
+            <span class="pin-body">
+              <span class="pin-t" data-i18n="pinBlazer">Mannequins · Blazers</span>
+              <span class="pin-c" data-count-zone="blazer">--</span>
+            </span>
+          </button>
+
+          <button type="button" class="arch-pin" style="left: 87%; top: 45%;" onclick="openZoneDrawer('chaussures', 'Galerie Chaussures Cuir', 'Deri Ayakkabı Galerisi')">
+            <span class="pin-pulse" aria-hidden="true"></span>
+            <span class="pin-body">
+              <span class="pin-t" data-i18n="pinShoes">Mur Chaussures</span>
+              <span class="pin-c" data-count-zone="chaussures">--</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Bottom Stage Bar -->
+        <div class="stage-hud-bottom container">
+          <div class="stage-progress-pill">
+            <span class="prog-txt" id="enter-prog-label" data-i18n="enterProgWalk">Visite en cours — scrollez ou touchez un rayon</span>
+            <div class="mini-bar"><div class="mini-fill" id="enter-prog-fill"></div></div>
+          </div>
+          <a href="#act-floors" class="btn-glass btn-sm">
+            <span data-i18n="goElevator">Ascenseur Étages 1–3</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACTE 3 — LA VESTE VIVANTE « FULL CANVAS » (VIDEO 1 STYLE)
+         ===================================================== -->
+    <section id="act-jacket" class="act-scroll-stage act-jacket-stage">
+      <div class="sticky-stage">
+        <div class="jacket-canvas-wrap" id="jacket-canvas-wrap">
+          <canvas id="canvas-suit" width="960" height="540" aria-label="Veste croisée ROMASTER Full Canvas interactive"></canvas>
+        </div>
+        <div class="jacket-radial-glow" aria-hidden="true"></div>
+
+        <!-- Interactive Spec Callouts (appear when jacket opens) -->
+        <div class="suit-callouts" id="suit-callouts">
+          <button type="button" class="spec-pin active" style="left: 24%; top: 38%;" onclick="selectSuitSpec(0)">
+            <span class="spec-dot" aria-hidden="true">1</span>
+            <span data-i18n="spec1Title">Laine Super 220's</span>
+          </button>
+          <button type="button" class="spec-pin" style="left: 33%; top: 64%;" onclick="selectSuitSpec(1)">
+            <span class="spec-dot" aria-hidden="true">2</span>
+            <span data-i18n="spec2Title">Croisé 6 Boutons</span>
+          </button>
+          <button type="button" class="spec-pin" style="left: 51%; top: 34%;" onclick="selectSuitSpec(2)">
+            <span class="spec-dot" aria-hidden="true">3</span>
+            <span data-i18n="spec3Title">Entoilage Full Canvas</span>
+          </button>
+          <button type="button" class="spec-pin" style="left: 69%; top: 52%;" onclick="selectSuitSpec(3)">
+            <span class="spec-dot" aria-hidden="true">4</span>
+            <span data-i18n="spec4Title">Doublure Satin Champagne</span>
+          </button>
+        </div>
+
+        <!-- Editorial Left / Bottom Controls -->
+        <div class="jacket-hud container">
+          <div class="jacket-info-panel">
+            <span class="eyebrow" data-i18n="act3Eyebrow">ACTE 03 · SAVOIR-FAIRE FULL CANVAS</span>
+            <h2 class="jacket-title" data-i18n="act3Title">La Veste Croisée Vivante</h2>
+            <p class="jacket-spec-detail" id="jacket-spec-detail" data-i18n="spec1Desc">
+              Tissu italien Super 220's sélectionné pour un tombé impeccable sans plis, disponible du 44 au 54.
+            </p>
+
+            <!-- Interactive Open/Close & Scrubber -->
+            <div class="jacket-scrubber-row">
+              <button type="button" class="btn-gold btn-sm" id="toggle-explode-btn" onclick="toggleJacketExplode()">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+                <span id="toggle-explode-txt" data-i18n="btnExplode">Ouvrir / Vue Éclatée</span>
+              </button>
+              <label class="scrubber-label">
+                <span class="sr-only">Contrôle d'ouverture de la veste</span>
+                <input type="range" id="suit-scrubber" min="0" max="100" value="0" oninput="onSuitScrub(this.value)">
+              </label>
+            </div>
+          </div>
+
+          <div class="jacket-config-panel">
+            <div class="config-block">
+              <span class="config-lbl" data-i18n="finishLbl">Nuance Atelier</span>
+              <div class="swatch-row" role="group" aria-label="Couleur de la veste">
+                <button type="button" class="swatch-btn active" data-finish="chocolate" onclick="setSuitFinish('chocolate')" aria-label="Chocolat">
+                  <span class="sw-dot" style="background:#5C3D2E"></span>
+                  <span data-i18n="finChoc">Chocolat</span>
+                </button>
+                <button type="button" class="swatch-btn" data-finish="beige" onclick="setSuitFinish('beige')" aria-label="Beige Crème">
+                  <span class="sw-dot" style="background:#D8C7AE"></span>
+                  <span data-i18n="finBeige">Beige</span>
+                </button>
+                <button type="button" class="swatch-btn" data-finish="navy" onclick="setSuitFinish('navy')" aria-label="Bleu Nuit">
+                  <span class="sw-dot" style="background:#1B2A4A"></span>
+                  <span data-i18n="finNavy">Bleu Nuit</span>
+                </button>
+                <button type="button" class="swatch-btn" data-finish="noir" onclick="setSuitFinish('noir')" aria-label="Noir">
+                  <span class="sw-dot" style="background:#18181B"></span>
+                  <span data-i18n="finNoir">Noir</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="config-block">
+              <span class="config-lbl" data-i18n="sizesWord">Tailles</span>
+              <div class="size-pills" id="suit-sizes">
+                <button type="button" class="size-pill" onclick="selectSuitSize(this,'44')">44</button>
+                <button type="button" class="size-pill active" onclick="selectSuitSize(this,'46')">46</button>
+                <button type="button" class="size-pill" onclick="selectSuitSize(this,'48')">48</button>
+                <button type="button" class="size-pill" onclick="selectSuitSize(this,'50')">50</button>
+                <button type="button" class="size-pill" onclick="selectSuitSize(this,'52')">52</button>
+                <button type="button" class="size-pill" onclick="selectSuitSize(this,'54')">54</button>
+              </div>
+            </div>
+
+            <div class="jacket-ctas">
+              <button type="button" class="btn-glass btn-sm" onclick="openZoneDrawer('croise', 'Costumes Croisés 220s', 'Kruvaze Takımlar')">
+                <span data-i18n="seeCroises">Voir les 36 Croisés</span>
+              </button>
+              <a id="suit-wa-link" href="https://wa.me/905375195244?text=Bonjour%20ROMASTER%2C%20je%20souhaite%20des%20informations%20sur%20le%20Costume%20Crois%C3%A9%20220s" target="_blank" rel="noopener" class="btn-gold btn-sm">
+                <span>WhatsApp · 160$</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACTE 4 — MAQUETTE 3D ISOMÉTRIQUE DES ÉTAGES (RDC / 1 / 2 / 3)
+         ===================================================== -->
+    <section id="act-floors" class="act-floors container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="act4Eyebrow">ACTE 04 · PLAN ARCHITECTURAL 3D</span>
+        <h2 class="section-title" data-i18n="act4Title">L'Expérience par Étage</h2>
+        <p class="section-sub" data-i18n="act4Sub">Sélectionnez un étage dans l'ascenseur et touchez les portants gauche ou droite sur la coupe 3D pour ouvrir la collection.</p>
+      </div>
+
+      <!-- Floor Selector Bar -->
+      <div class="floor-tabs" role="tablist" aria-label="Étages du showroom">
+        <button type="button" class="floor-tab active" role="tab" aria-selected="true" data-floor="RDC" onclick="selectIsoFloor('RDC')">
+          <span class="ft-num">RDC</span>
+          <span class="ft-name" data-i18n="flRdc">Détail &amp; Accueil</span>
+        </button>
+        <button type="button" class="floor-tab" role="tab" aria-selected="false" data-floor="1" onclick="selectIsoFloor('1')">
+          <span class="ft-num">01</span>
+          <span class="ft-name" data-i18n="fl1">Gros &amp; Croisés</span>
+        </button>
+        <button type="button" class="floor-tab" role="tab" aria-selected="false" data-floor="2" onclick="selectIsoFloor('2')">
+          <span class="ft-num">02</span>
+          <span class="ft-name" data-i18n="fl2">Blazers &amp; Pantalons</span>
+        </button>
+        <button type="button" class="floor-tab" role="tab" aria-selected="false" data-floor="3" onclick="selectIsoFloor('3')">
+          <span class="ft-num">03</span>
+          <span class="ft-name" data-i18n="fl3">Export &amp; Lots</span>
+        </button>
+      </div>
+
+      <!-- Isometric Cutaway Interactive Stage -->
+      <div class="iso-stage">
+        <img src="assets/cinema/07_iso_cutaway.webp" alt="Coupe isométrique 3D du showroom ROMASTER" class="iso-img">
+        <div class="iso-scrim"></div>
+
+        <!-- Left & Right Rectangular Interactive Bays overlaid on Isometric Cutaway -->
+        <div class="iso-bays" id="iso-bays"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACTE 5 — CATALOGUE COMPLET (235 PRODUITS RÉELS)
+         ===================================================== -->
+    <section id="act-catalog" class="act-catalog container">
+      <div class="section-header">
+        <span class="eyebrow" data-i18n="act5Eyebrow">ACTE 05 · ARCHIVE COMPLÈTE BOUTIQUE</span>
+        <h2 class="section-title" data-i18n="act5Title">Catalogue ROMASTER</h2>
+        <p class="section-sub" id="catalog-count-sub">235 modèles disponibles · Détail &amp; Gros</p>
+      </div>
+
+      <!-- Search + Category + Color Filters -->
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <input type="search" id="cat-search" placeholder="Rechercher un modèle, #ID, coupe, couleur…" oninput="onSearchInput(this.value)">
+        </div>
+
+        <div class="filter-strip" id="cat-filter-strip" role="group" aria-label="Filtrer par coupe ou catégorie"></div>
+        <div class="filter-strip color-strip" id="color-filter-strip" role="group" aria-label="Filtrer par couleur"></div>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="catalog-grid" id="catalog-grid"></div>
+
+      <div class="load-more-wrap" id="load-more-wrap">
+        <button type="button" class="btn-glass" id="load-more-btn" onclick="loadMoreCatalog()">
+          <span data-i18n="loadMore">Afficher plus de modèles</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Official Store Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">ROMASTER® · 1987</div>
+        <p class="footer-addr">Mesihpaşa Mah. Aksaray Cad. No:3 · Laleli, Istanbul, Türkiye</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/905375195244" target="_blank" rel="noopener" class="footer-link">WhatsApp · +90 537 519 52 44</a>
+        <a href="https://instagram.com/romasterofficial" target="_blank" rel="noopener" class="footer-link">Instagram · @romasterofficial</a>
+        <a href="https://t.me/ROMASTERSHOP" target="_blank" rel="noopener" class="footer-link">Telegram · t.me/ROMASTERSHOP</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Instant Bottom-Sheet Catalog Drawer (used by Showroom & Isometric pins) -->
+  <div class="drawer-backdrop" id="drawer-backdrop" onclick="if(event.target===this) closeDrawer()">
+    <div class="drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <div>
+          <h3 class="drawer-title" id="drawer-title">Collection</h3>
+          <p class="drawer-sub" id="drawer-sub">0 modèles</p>
+        </div>
+        <button type="button" class="icon-close-btn" onclick="closeDrawer()" aria-label="Fermer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-chips" id="drawer-color-chips"></div>
+      <div class="drawer-grid" id="drawer-grid"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Product Detail Lightbox Modal -->
+  <div class="modal-backdrop" id="product-modal" onclick="if(event.target===this) closeProductModal()">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title-el">
+      <div class="modal-media">
+        <img id="modal-main-img" src="" alt="">
+        <button type="button" class="icon-close-btn modal-close-abs" onclick="closeProductModal()" aria-label="Fermer la fiche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+        <div class="modal-thumbs" id="modal-thumbs"></div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

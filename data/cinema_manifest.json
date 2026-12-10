@@ -1,0 +1,21 @@
+{
+  "images": {
+    "01_maquette": "assets/cinema/01_maquette.webp",
+    "02_facade": "assets/cinema/02_facade.webp",
+    "03_rdc_day": "assets/cinema/03_rdc_day.webp",
+    "04_rdc_night": "assets/cinema/04_rdc_night.webp",
+    "05_suit_closed": "assets/cinema/05_suit_closed.webp",
+    "06_suit_exploded": "assets/cinema/06_suit_exploded.webp",
+    "07_iso_cutaway": "assets/cinema/07_iso_cutaway.webp"
+  },
+  "sequences": {
+    "seq_enter": {
+      "count": 79,
+      "prefix": "assets/seq_enter/"
+    },
+    "seq_suit": {
+      "count": 79,
+      "prefix": "assets/seq_suit/"
+    }
+  }
+}
